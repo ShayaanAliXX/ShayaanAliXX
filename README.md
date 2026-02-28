@@ -44,8 +44,8 @@
 ## 📫 Connect With Me
 
 - 📧 Email: syed.shayaan.ali786@gmail.com  
-- 💼 LinkedIn: *(add link)*  
-- 🌐 Portfolio: *(add if available)*  
+- 💼 LinkedIn: https://www.linkedin.com/in/shayaan-ali-765330369/
+- 🌐 Portfolio: https://shayan-ali.netlify.app/
 
 ---
 
