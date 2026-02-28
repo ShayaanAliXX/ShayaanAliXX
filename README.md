@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hello, I'm Syed Shayaan Ali!
 
-<!--
-**ShayaanAliXX/ShayaanAliXX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Aspiring AI Engineer | Python & Web Developer | Tech Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🔭 Currently building AI chatbots and intelligent web applications  
+- 🌱 Learning **Machine Learning, RAG systems, and scalable backend development**  
+- 💡 Passionate about **Artificial Intelligence and problem solving**  
+- 🎯 Goal: Become a professional AI Engineer  
+
+---
+
+## 🛠 Tech Stack
+
+**Languages & Frameworks**
+
+- Python  
+- Django & Django REST Framework  
+- JavaScript  
+- HTML, CSS, Bootstrap  
+- Arduino  
+
+**AI & Tools**
+
+- Machine Learning (basic)  
+- LangChain  
+- Git & GitHub  
+- MySQL / SQLite  
+
+---
+
+## 📌 Featured Projects
+
+- 🤖 University AI Chatbot with RAG  
+- 🧠 AI Text Classification System  
+- 🏎 Autonomous Off-Road Track Robot  
+- ✅ To-Do REST API  
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: syed.shayaan.ali786@gmail.com  
+- 💼 LinkedIn: *(add link)*  
+- 🌐 Portfolio: *(add if available)*  
+
+---
+
+⭐ *Always learning. Always building.*
